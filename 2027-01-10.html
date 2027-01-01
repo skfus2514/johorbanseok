@@ -1,0 +1,685 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>조호 반석교회 주보 (2027-2 · 1/10)</title>
+  <meta name="description" content="생명의 하나님, 우리를 하나되게 하소서 · 2027년 1월 3일 주일예배 모바일 주보">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="조호 반석교회">
+  <meta property="og:title" content="조호 반석교회 주보 (2027-2 · 1/10)">
+  <meta property="og:description" content="생명의 하나님, 우리를 하나되게 하소서 · 2027. 01. 10. 주일예배 모바일 주보">
+  <meta property="og:url" content="https://skfus2514.github.io/johorbanseok/2027-01-10.html">
+  <meta property="og:image" content="https://skfus2514.github.io/johorbanseok/og-2027-2.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="조호 반석교회 주보 (2027-2 · 1/10)">
+  <meta name="twitter:description" content="생명의 하나님, 우리를 하나되게 하소서 · 2027. 01. 10. 주일예배 모바일 주보">
+  <meta name="twitter:image" content="https://skfus2514.github.io/johorbanseok/og-2027-2.png">
+  <link rel="icon" type="image/png" href="logo.png">
+  <style>
+    :root {
+      --blue: #1F4E79;
+      --teal: #2A7F94;
+      --coral: #D96B43;
+      --gold: #D49E35;
+      --ink: #1F2937;
+      --muted: #526070;
+      --line: #E2E8F0;
+      --soft: #F7FAFC;
+      --warm: #FFF9F2;
+      --warm-line: #F0DEC4;
+      --bg: #FFFFFF;
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: #F1F5F9;
+      color: var(--ink);
+      font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .sheet {
+      max-width: 560px;
+      margin: 0 auto;
+      background: var(--bg);
+      min-height: 100vh;
+      box-shadow: 0 4px 30px rgba(15, 23, 42, 0.06);
+      padding-bottom: calc(48px + env(safe-area-inset-bottom));
+    }
+
+    .stripe {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      height: 7px;
+      position: sticky;
+      top: 0;
+      z-index: 30;
+    }
+    .stripe i:nth-child(1) { background: var(--blue); }
+    .stripe i:nth-child(2) { background: var(--teal); }
+    .stripe i:nth-child(3) { background: var(--coral); }
+    .stripe i:nth-child(4) { background: var(--gold); }
+
+    /* Hero */
+    .hero {
+      padding: 22px 22px 20px;
+      text-align: center;
+      background: #FFFFFF;
+    }
+    .meta-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      font-size: 13px;
+      margin-bottom: 22px;
+      text-align: left;
+    }
+    .meta-left strong { display: block; font-size: 15px; color: var(--ink); letter-spacing: 0.02em; }
+    .meta-left span { color: var(--teal); font-weight: 500; font-size: 12px; }
+    .meta-right { text-align: right; }
+    .meta-right strong { display: block; font-size: 14px; color: var(--ink); }
+    .meta-right span { color: var(--muted); font-size: 12px; }
+
+    .vision-title {
+      font-family: Hahmlet, Georgia, serif;
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--blue);
+      line-height: 1.32;
+      margin: 0 0 8px;
+      letter-spacing: -0.02em;
+    }
+    .vision-verse {
+      font-size: 14px;
+      color: var(--ink);
+      margin: 0 0 18px;
+    }
+    .hero-ribbon {
+      width: 68%;
+      max-width: 280px;
+      height: auto;
+      display: block;
+      margin: 0 auto 14px;
+    }
+    .scroll-cue {
+      display: inline-block;
+      margin-top: 6px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      background: var(--soft);
+      border: 1px solid var(--line);
+      color: var(--blue);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      min-height: 40px;
+    }
+    .scroll-cue:active { opacity: 0.7; }
+
+    /* Sticky section nav */
+    .nav {
+      position: sticky;
+      top: 7px;
+      z-index: 20;
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding: 10px 16px;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      scrollbar-width: none;
+    }
+    .nav::-webkit-scrollbar { display: none; }
+    .nav a {
+      flex: 0 0 auto;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: var(--soft);
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .nav a:active { background: #E2E8F0; }
+
+    /* Sections */
+    section {
+      padding: 30px 22px 12px;
+      scroll-margin-top: 62px;
+    }
+    .sec-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding-bottom: 10px;
+      margin-bottom: 18px;
+      border-bottom: 2px solid var(--gold);
+    }
+    .sec-head h2 {
+      font-family: Hahmlet, Georgia, serif;
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--blue);
+      margin: 0;
+    }
+    .sec-head span {
+      font-size: 13px;
+      color: var(--teal);
+      font-weight: 500;
+    }
+
+    /* Group pills */
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 5px 14px;
+      border-radius: 999px;
+      color: #fff;
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .pill.blue { background: var(--blue); }
+    .pill.coral { background: var(--coral); }
+    .pill.teal { background: var(--teal); }
+    .pill-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 18px 0 8px;
+    }
+    .pill-row .note { font-size: 12.5px; color: var(--muted); }
+
+    /* Worship rows */
+    .order-list { list-style: none; padding: 0; margin: 0; }
+    .order-item {
+      display: grid;
+      grid-template-columns: 102px 1fr auto;
+      gap: 8px;
+      align-items: baseline;
+      padding: 11px 2px;
+      border-bottom: 1px solid #F1F5F9;
+      font-size: 15.5px;
+    }
+    .order-item .label { font-weight: 700; color: var(--ink); }
+    .order-item .detail { color: var(--blue); text-align: center; font-weight: 500; }
+    .order-item .who { color: var(--ink); text-align: right; white-space: nowrap; }
+
+    /* Cards */
+    .card {
+      background: var(--soft);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 18px;
+      margin-bottom: 14px;
+    }
+    .card.warm {
+      background: var(--warm);
+      border-color: var(--warm-line);
+    }
+    .card h3 {
+      font-family: Hahmlet, Georgia, serif;
+      font-size: 18.5px;
+      color: var(--blue);
+      margin: 0 0 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 28px;
+      height: 24px;
+      padding: 0 7px;
+      border-radius: 999px;
+      color: #fff;
+      font-family: Pretendard, sans-serif;
+      font-size: 12.5px;
+      font-weight: 700;
+    }
+    .num.blue { background: var(--blue); }
+    .num.teal { background: var(--teal); }
+    .num.coral { background: var(--coral); }
+    .lyrics {
+      margin: 0;
+      font-size: 15.5px;
+      line-height: 1.75;
+      color: var(--ink);
+      white-space: pre-line;
+    }
+    .placeholder {
+      margin: 0;
+      font-size: 14.5px;
+      line-height: 1.65;
+      color: var(--muted);
+    }
+
+    /* Prayers */
+    .prayer-list { list-style: none; padding: 0; margin: 0; }
+    .prayer-list li {
+      display: grid;
+      grid-template-columns: 12px 1fr;
+      gap: 8px;
+      align-items: start;
+      padding: 9px 0;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+    .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      margin-top: 10px;
+    }
+
+    /* Volunteers grid */
+    .vol-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 10px;
+    }
+    .vol-box {
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      overflow: hidden;
+      background: #fff;
+    }
+    .vol-box .vh {
+      background: #EAF2F6;
+      color: var(--blue);
+      font-weight: 700;
+      font-size: 13.5px;
+      text-align: center;
+      padding: 7px 6px;
+    }
+    .vol-box .vb {
+      padding: 10px 8px;
+      font-size: 14px;
+      text-align: center;
+      line-height: 1.6;
+      color: var(--ink);
+    }
+
+    
+    /* Date table for prayer & scripture reading */
+    .date-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      font-size: 14px;
+    }
+    .date-table th, .date-table td {
+      padding: 9px 10px;
+      text-align: center;
+      border-bottom: 1px solid var(--line);
+      border-right: 1px solid var(--line);
+    }
+    .date-table th:last-child, .date-table td:last-child { border-right: none; }
+    .date-table tr:last-child td { border-bottom: none; }
+    .date-table th {
+      background: #EAF2F7;
+      color: var(--blue);
+      font-weight: 700;
+      font-size: 13.5px;
+    }
+    .date-table td.dt {
+      background: var(--soft);
+      color: var(--blue);
+      font-weight: 700;
+      width: 24%;
+    }
+    .sched-grid-table {
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: fixed;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      font-size: 13.5px;
+      background: #FFFFFF;
+    }
+    .sched-grid-table th, .sched-grid-table td {
+      padding: 10px 6px;
+      text-align: center;
+      border-bottom: 1px solid var(--line);
+      border-right: 1px solid var(--line);
+      word-break: keep-all;
+      line-height: 1.45;
+    }
+    .sched-grid-table th:last-child, .sched-grid-table td:last-child { border-right: none; }
+    .sched-grid-table tr:last-child td { border-bottom: none; }
+    .sched-grid-table th {
+      background: #EAF2F7;
+      color: var(--blue);
+      font-weight: 700;
+    }
+    .sched-grid-table td.nm {
+      background: var(--soft);
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    /* News */
+    .news-list {
+      padding-left: 18px;
+      margin: 0;
+      font-size: 15px;
+      line-height: 1.7;
+    }
+    .news-list li { margin-bottom: 8px; }
+    .welcome-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      font-size: 15px;
+      line-height: 1.7;
+    }
+    .welcome-list li { margin-bottom: 5px; }
+
+    /* Schedule */
+    .sched-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      background: var(--soft);
+      border-radius: 10px;
+      padding: 11px 14px;
+      margin-bottom: 8px;
+      font-size: 14.5px;
+    }
+    .sched-row strong { color: var(--blue); white-space: nowrap; }
+    .sched-row span { color: var(--ink); text-align: right; }
+
+    /* Copy rows */
+    .acct {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding: 11px 0;
+      border-bottom: 1px solid #F0DEC4;
+    }
+    .acct:last-child { border-bottom: none; padding-bottom: 2px; }
+    .acct-info { min-width: 0; }
+    .acct-info .tag { font-size: 12.5px; font-weight: 700; color: var(--coral); }
+    .acct-info .num-txt { font-size: 15px; font-weight: 700; color: var(--ink); word-break: break-all; }
+    .acct-info .owner { font-size: 13px; color: var(--muted); }
+    .copy-btn {
+      flex: 0 0 auto;
+      min-height: 44px;
+      padding: 0 14px;
+      border-radius: 10px;
+      border: 1px solid var(--warm-line);
+      background: #FFFFFF;
+      color: var(--blue);
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .copy-btn:active { background: #F5E8D6; }
+    .copy-btn.done { background: var(--blue); color: #fff; border-color: var(--blue); }
+
+    .tel-link {
+      display: inline-block;
+      color: var(--blue);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    footer {
+      padding: 28px 22px 10px;
+      text-align: center;
+    }
+    .foot-logo {
+      width: 210px;
+      height: auto;
+      display: block;
+      margin: 0 auto 10px;
+    }
+    .foot-info {
+      font-size: 12.5px;
+      color: var(--muted);
+      line-height: 1.6;
+      margin: 0;
+    }
+
+    @media (min-width: 720px) {
+      body { padding: 24px 0; }
+      .sheet { border-radius: 20px; overflow: hidden; }
+      .vision-title { font-size: 32px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="sheet">
+    <div class="stripe"><i></i><i></i><i></i><i></i></div>
+
+    <header class="hero">
+      <div class="meta-row">
+        <div class="meta-left">
+          <strong>2027 - 2</strong>
+          <span>VISION 2027</span>
+        </div>
+        <div class="meta-right">
+          <strong>2027. 01. 10.</strong>
+          <span>창립일 2019년 2월 3일</span>
+        </div>
+      </div>
+
+      <h1 class="vision-title">생명의 하나님,<br>우리를 하나되게 하소서</h1>
+      <p class="vision-verse">창세기 1:1~5</p>
+
+      <img class="hero-ribbon" src="ribbon.png" alt="조호 반석교회 리본 십자가">
+      <a class="scroll-cue" href="#worship">▼ 스크롤해서 예배·찬양 보기 ▼</a>
+    </header>
+
+    <nav class="nav" aria-label="주보 메뉴">
+      <a href="#worship">예배순서</a>
+      <a href="#word">말씀·찬송</a>
+      <a href="#prayer">기도·소식</a>
+      <a href="#info">안내·계좌</a>
+    </nav>
+
+    <!-- 1. 예배 순서 -->
+    <section id="worship">
+      <div class="sec-head">
+        <h2>주일 낮 예배</h2>
+        <span>1부 09:00 · 2부 11:00</span>
+      </div>
+
+      <div class="pill-row">
+        <span class="pill blue">경배와 찬양</span>
+        <span class="note">※ 표는 일어서서 · 인도: 담임목사</span>
+      </div>
+      <ul class="order-list">
+        <li class="order-item"><span class="label">준비찬양</span><span class="detail">엘로힘 찬양팀</span><span class="who">송다현 청년</span></li>
+        <li class="order-item"><span class="label">※ 입례찬양</span><span class="detail">우리 주 하나님</span><span class="who">다 함께</span></li>
+        <li class="order-item"><span class="label">※ 예배부름</span><span class="detail">역대상 16:28~29</span><span class="who">인도자</span></li>
+        <li class="order-item"><span class="label">※ 기원</span><span class="detail"></span><span class="who">인도자</span></li>
+        <li class="order-item"><span class="label">※ 신앙고백</span><span class="detail">사도신경</span><span class="who">다 함께</span></li>
+        <li class="order-item"><span class="label">찬송</span><span class="detail">565장</span><span class="who">다 함께</span></li>
+        <li class="order-item"><span class="label">대표기도</span><span class="detail"></span><span class="who">김숙자 집사</span></li>
+      </ul>
+
+      <div class="pill-row"><span class="pill coral">소식과 축복</span></div>
+      <ul class="order-list">
+        <li class="order-item"><span class="label">교회소식</span><span class="detail"></span><span class="who">인도자</span></li>
+      </ul>
+
+      <div class="pill-row"><span class="pill teal">말씀과 결단</span></div>
+      <ul class="order-list">
+        <li class="order-item"><span class="label">성경봉독</span><span class="detail">창 1:1~5</span><span class="who">임혜리 집사</span></li>
+        <li class="order-item"><span class="label">말씀선포</span><span class="detail">천지를 창조하신 하나님</span><span class="who">담임목사</span></li>
+        <li class="order-item"><span class="label">※ 결단찬양</span><span class="detail">하나님의 부르심</span><span class="who">다 함께</span></li>
+        <li class="order-item"><span class="label">※ 봉헌/기도</span><span class="detail"></span><span class="who">봉사위원</span></li>
+        <li class="order-item"><span class="label">축도</span><span class="detail"></span><span class="who">담임목사</span></li>
+      </ul>
+    </section>
+
+    <!-- 3. 오늘의 말씀 & 찬송 -->
+    <section id="word">
+      <div class="sec-head">
+        <h2>말씀 · 찬송</h2>
+        <span>신 30:19~20 · 엡 4:1~6</span>
+      </div>
+
+      <article class="card">
+        <h3>오늘의 말씀</h3>
+        <p class="placeholder">사용하시는 성경 번역본(개역개정 등) 구절 텍스트를 보내 주시면 이곳에 정확하게 채워 드립니다.</p>
+      </article>
+
+      <article class="card warm">
+        <h3>찬송 · 565장</h3>
+        <p class="placeholder">(교회가 쓰시는 절 가사 텍스트 입력 자리)</p>
+      </article>
+    </section>
+
+    <!-- 4. 믿음의 글 & 기도 제목 & 교회소식 -->
+    <section id="prayer">
+      <div class="sec-head">
+        <h2>믿음의 글 · 기도 제목</h2>
+        <span>1월 안내</span>
+      </div>
+
+      <article class="card">
+        <h3>믿음의 글</h3>
+        <p class="placeholder">생명의 하나님, 우리를 하나되게 하소서.<br><br>매주 담임목사님 칼럼이나 설교 요약을 이곳에 깔끔하게 올릴 수 있습니다.</p>
+      </article>
+
+      <article class="card">
+        <h3>1월 기도 제목</h3>
+        <ul class="prayer-list">
+          <li><span class="dot" style="background:var(--blue)"></span><span>2027년 비전 선포대로(생명의 하나님, 우리를 하나되게 하소서)를 실천하는 삶이 되게 하소서.</span></li>
+          <li><span class="dot" style="background:var(--blue)"></span><span>새로운 한 해를 계획하고 준비한 모든 것들을 이루는 해가 되게 하소서.</span></li>
+          <li><span class="dot" style="background:var(--blue)"></span><span>1월에 있을 신년 찬양 &amp; 말씀 집회가 은혜롭게 진행되게 하소서.</span></li>
+          <li><span class="dot" style="background:var(--blue)"></span><span>2027년도 말씀과 기도의 삶이 되게 하소서.</span></li>
+          <li><span class="dot" style="background:var(--blue)"></span><span>교회 환우들의 치료와 회복, 질병으로 고통 가운데 계신 성도들과 사업장·직장을 위해서.</span></li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>새가족을 환영합니다</h3>
+        <ul class="prayer-list">
+          <li><span class="dot" style="background:var(--blue)"></span><span>처음 나오신 분들을 주님의 이름으로 환영합니다.</span></li>
+          <li><span class="dot" style="background:var(--blue)"></span><span>예배 후 담임목사를 만나 축복기도 받으시기 바랍니다.</span></li>
+          <li><span class="dot" style="background:var(--blue)"></span><span>헌금봉투는 반석홀 입구 옆 책상에 구비되어 있습니다.</span></li>
+          <li><span class="dot" style="background:var(--blue)"></span><span>예배 후 간단한 식사가 준비되어 있습니다.</span></li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>교회소식</h3>
+        <ul class="prayer-list">
+          <li><span class="dot" style="background:var(--blue)"></span><span>예배 시작 전 자리에 착석해 찬양과 기도로 준비합시다.</span></li>
+          <li><span class="dot" style="background:var(--blue)"></span><span>실시간 방송 : 유튜브 '조호반석교회' 실시간 송출됩니다.</span></li>
+          <li><span class="dot" style="background:var(--blue)"></span><span>모임 안내 : 중보기도 화 오전 10시 / 성장반 목 오전 10시</span></li>
+          <li><span class="dot" style="background:var(--blue)"></span><span>2027년 비전 : '생명의 하나님, 우리를 하나되게 하소서'</span></li>
+        </ul>
+      </article>
+
+      <h3 style="font-family:Hahmlet,serif;color:var(--blue);font-size:19px;margin:24px 0 8px;">1월 섬기는 분들</h3>
+      <div class="vol-grid">
+        <div class="vol-box"><div class="vh">찬양</div><div class="vb">지련화 · 천민주 · 정은경<br>김현진 · 송다현 · 이현림</div></div>
+        <div class="vol-box"><div class="vh">반주</div><div class="vb">김방선 · 김지나 집사<br>드럼 박성원 · 기타 순선우<br>세컨 지정연</div></div>
+        <div class="vol-box"><div class="vh">음향/방송</div><div class="vb">김진홍 집사<br>강의규 성도</div></div>
+        <div class="vol-box"><div class="vh">새가족 안내</div><div class="vb">이경하 집사 · 양희순 집사<br>김고운 집사 · 김한나 집사</div></div>
+        <div class="vol-box" style="grid-column: span 2;"><div class="vh">헌금위원</div><div class="vb">1월 봉사자 · 정재희 집사</div></div>
+      </div>
+
+      <table class="date-table" aria-label="1월 대표기도 및 성경봉독">
+        <thead>
+          <tr><th></th><th>대표기도</th><th>성경봉독</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="dt">3일</td><td>박희명 집사</td><td>이세명 집사</td></tr>
+          <tr><td class="dt">10일</td><td>김숙자 집사</td><td>임혜리 집사</td></tr>
+          <tr><td class="dt">17일</td><td>김고운 집사</td><td>구세희 성도</td></tr>
+          <tr><td class="dt">24일</td><td>이경하 집사</td><td>이민옥 집사</td></tr>
+          <tr><td class="dt">31일</td><td>지련화</td><td>한희순 집사</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- 5. 예배 시간 / 헌금 계좌 / 오시는 길 -->
+    <section id="info">
+      <div class="sec-head">
+        <h2>예배 안내 · 헌금 계좌</h2>
+        <span>오시는 길</span>
+      </div>
+
+      <table class="sched-grid-table" aria-label="예배시간 안내">
+        <colgroup>
+          <col style="width:40%">
+          <col style="width:60%">
+        </colgroup>
+        <thead>
+          <tr><th>구분</th><th>시간</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="nm">주일 예배</td><td>1부 오전 09:00 · 2부 오전 11:00</td></tr>
+          <tr><td class="nm">아동부 예배</td><td>오전 10:30</td></tr>
+          <tr><td class="nm">학생부 예배</td><td>오전 11:30</td></tr>
+          <tr><td class="nm">새가족교육</td><td>오전 10:00</td></tr>
+          <tr><td class="nm">문화센터</td><td>주중 및 주말</td></tr>
+          <tr><td class="nm">중보기도 모임</td><td>화요일 오전 10:00</td></tr>
+          <tr><td class="nm">목요 성장반</td><td>목 오전 10:00<br>저녁 7:00</td></tr>
+          <tr><td class="nm">마을 모임</td><td>각 마을별로</td></tr>
+          <tr><td class="nm">월삭새벽기도</td><td>매달 1일 오전 6:00</td></tr>
+        </tbody>
+      </table>
+
+      <div class="card warm" style="margin-top:18px;">
+        <h3>반석교회 헌금 계좌</h3>
+        <div class="acct">
+          <div class="acct-info">
+            <div class="tag">한국 · IM뱅크(대구)</div>
+            <div class="num-txt">174-08-148775-001</div>
+            <div class="owner">예금주 : 석용균</div>
+          </div>
+        </div>
+        <div class="acct">
+          <div class="acct-info">
+            <div class="tag">말레이시아 · MAYBANK</div>
+            <div class="num-txt">551276079534</div>
+            <div class="owner">예금주 : Suk Yong Gyoon</div>
+          </div>
+        </div>
+        <p class="placeholder" style="margin-top:8px;font-size:12.5px;">※ 계좌번호를 길게 누르면 바로 복사할 수 있어요.</p>
+      </div>
+
+      <div class="card">
+        <h3>찾아오시는 길 · 문의</h3>
+        <ul class="prayer-list">
+          <li><span class="dot" style="background:var(--blue)"></span><span>웨이즈·구글맵 : <strong>'조호 반석교회'</strong></span></li>
+          <li><span class="dot" style="background:var(--blue)"></span><span>레고랜드 5분 · Sunway 3분 · 푸트리하버 8분</span></li>
+          <li><span class="dot" style="background:var(--blue)"></span><span>담임목사 : 석용균 목사 (<a class="tel-link" href="tel:+60167820566">+60 16 782 0566</a>)</span></li>
+          <li><span class="dot" style="background:var(--blue)"></span><span>부교역자 : 강찬용 전도사</span></li>
+          <li><span class="dot" style="background:var(--blue)"></span><span>주소 : no65-1, block A3, pusat perdagangan ion medini3, persiaran medini sentral 5. 79250</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <footer>
+      <img class="foot-logo" src="logo.png" alt="조호 반석교회">
+      <p class="foot-info">예배 · 치유 · 화합 · 선교<br>창립일 2019년 2월 3일</p>
+    </footer>
+  </main>
+</body>
+</html>
