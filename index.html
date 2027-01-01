@@ -313,6 +313,68 @@
       color: var(--ink);
     }
 
+    
+    /* Date table for prayer & scripture reading */
+    .date-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      font-size: 14px;
+    }
+    .date-table th, .date-table td {
+      padding: 9px 10px;
+      text-align: center;
+      border-bottom: 1px solid var(--line);
+      border-right: 1px solid var(--line);
+    }
+    .date-table th:last-child, .date-table td:last-child { border-right: none; }
+    .date-table tr:last-child td { border-bottom: none; }
+    .date-table th {
+      background: #EAF2F7;
+      color: var(--blue);
+      font-weight: 700;
+      font-size: 13.5px;
+    }
+    .date-table td.dt {
+      background: var(--soft);
+      color: var(--blue);
+      font-weight: 700;
+      width: 24%;
+    }
+    .sched-grid-table {
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: fixed;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      font-size: 13.5px;
+      background: #FFFFFF;
+    }
+    .sched-grid-table th, .sched-grid-table td {
+      padding: 10px 6px;
+      text-align: center;
+      border-bottom: 1px solid var(--line);
+      border-right: 1px solid var(--line);
+      word-break: keep-all;
+      line-height: 1.45;
+    }
+    .sched-grid-table th:last-child, .sched-grid-table td:last-child { border-right: none; }
+    .sched-grid-table tr:last-child td { border-bottom: none; }
+    .sched-grid-table th {
+      background: #EAF2F7;
+      color: var(--blue);
+      font-weight: 700;
+    }
+    .sched-grid-table td.nm {
+      background: var(--soft);
+      font-weight: 700;
+      color: var(--ink);
+    }
+
     /* News */
     .news-list {
       padding-left: 18px;
@@ -566,14 +628,25 @@
 
       <h3 style="font-family:Hahmlet,serif;color:var(--blue);font-size:19px;margin:24px 0 8px;">1월 섬기는 분들</h3>
       <div class="vol-grid">
-        <div class="vol-box"><div class="vh">음향/방송</div><div class="vb">김진홍 집사<br>강의규 성도</div></div>
-        <div class="vol-box"><div class="vh">헌금위원</div><div class="vb">1월 봉사자<br>정재희 집사</div></div>
-        <div class="vol-box"><div class="vh">1월 대표기도</div><div class="vb">3일 박희명 · 10일 김숙자<br>17일 김고운 · 24일 이경하<br>31일 지련화</div></div>
-        <div class="vol-box"><div class="vh">새가족 안내</div><div class="vb">이경하 집사 · 양희순 집사<br>김고운 집사 · 김한나 집사</div></div>
-        <div class="vol-box"><div class="vh">반주</div><div class="vb">김방선 집사 · 김지나 집사<br>드럼 박성원 · 기타 순선우<br>세컨 지정연</div></div>
         <div class="vol-box"><div class="vh">찬양</div><div class="vb">지련화 · 천민주 · 정은경<br>김현진 · 송다현 · 이현림</div></div>
-        <div class="vol-box" style="grid-column: span 2;"><div class="vh">성경봉독</div><div class="vb">이세명 집사 · 임혜리 집사 · 구세희 성도 · 이민옥 집사 · 한희순 집사</div></div>
+        <div class="vol-box"><div class="vh">반주</div><div class="vb">김방선 · 김지나 집사<br>드럼 박성원 · 기타 순선우<br>세컨 지정연</div></div>
+        <div class="vol-box"><div class="vh">음향/방송</div><div class="vb">김진홍 집사<br>강의규 성도</div></div>
+        <div class="vol-box"><div class="vh">새가족 안내</div><div class="vb">이경하 집사 · 양희순 집사<br>김고운 집사 · 김한나 집사</div></div>
+        <div class="vol-box" style="grid-column: span 2;"><div class="vh">헌금위원</div><div class="vb">1월 봉사자 · 정재희 집사</div></div>
       </div>
+
+      <table class="date-table" aria-label="1월 대표기도 및 성경봉독">
+        <thead>
+          <tr><th></th><th>대표기도</th><th>성경봉독</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="dt">3일</td><td>박희명 집사</td><td>이세명 집사</td></tr>
+          <tr><td class="dt">10일</td><td>김숙자 집사</td><td>임혜리 집사</td></tr>
+          <tr><td class="dt">17일</td><td>김고운 집사</td><td>구세희 성도</td></tr>
+          <tr><td class="dt">24일</td><td>이경하 집사</td><td>이민옥 집사</td></tr>
+          <tr><td class="dt">31일</td><td>지련화</td><td>한희순 집사</td></tr>
+        </tbody>
+      </table>
     </section>
 
     <!-- 5. 예배 시간 / 헌금 계좌 / 오시는 길 -->
@@ -583,14 +656,27 @@
         <span>오시는 길</span>
       </div>
 
-      <div class="sched-row"><strong>주일 1부 · 2부 예배</strong><span>오전 09:00 · 11:00 (한글학교)</span></div>
-      <div class="sched-row"><strong>아동부 예배</strong><span>오전 10:30 (마하나임홀)</span></div>
-      <div class="sched-row"><strong>학생부 예배</strong><span>주일 오후 1:00 (1층 한글학교)</span></div>
-      <div class="sched-row"><strong>월삭새벽기도</strong><span>매달 1일 오전 6:00 (반석홀)</span></div>
-      <div class="sched-row"><strong>중보기도 모임</strong><span>화요일 오전 10:00 (마하나임홀)</span></div>
-      <div class="sched-row"><strong>목요 성장반</strong><span>목 오전 10:00 / 저녁 7:00</span></div>
-      <div class="sched-row"><strong>새가족교육</strong><span>주일 오전 10:00 (1층 한글학교)</span></div>
-      <div class="sched-row"><strong>한글학교</strong><span>토요일 오전 9:30 (한글학교)</span></div>
+      <table class="sched-grid-table" aria-label="예배시간 안내">
+        <colgroup>
+          <col style="width:28%">
+          <col style="width:36%">
+          <col style="width:36%">
+        </colgroup>
+        <thead>
+          <tr><th>구분</th><th>시간</th><th>장소</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="nm">주일 예배</td><td>1부 오전 09:00<br>2부 오전 11:00</td><td>한글학교</td></tr>
+          <tr><td class="nm">아동부 예배</td><td>오전 10:30</td><td>마하나임홀</td></tr>
+          <tr><td class="nm">학생부 예배</td><td>오전 11:30</td><td>1층 한글학교</td></tr>
+          <tr><td class="nm">새가족교육</td><td>주일 오전 10:00</td><td>1층 한글학교</td></tr>
+          <tr><td class="nm">문화센터</td><td>주중 및 주말</td><td>-</td></tr>
+          <tr><td class="nm">중보기도 모임</td><td>화요일 오전 10:00</td><td>마하나임홀</td></tr>
+          <tr><td class="nm">목요 성장반</td><td>목 오전 10:00 / 저녁 7:00</td><td>-</td></tr>
+          <tr><td class="nm">마을 모임</td><td>각 마을별로</td><td>-</td></tr>
+          <tr><td class="nm">월삭새벽기도</td><td>매달 1일 오전 6:00</td><td>반석홀</td></tr>
+        </tbody>
+      </table>
 
       <div class="card warm" style="margin-top:18px;">
         <h3>반석교회 헌금 계좌</h3>
@@ -613,12 +699,12 @@
 
       <div class="card">
         <h3>찾아오시는 길 · 문의</h3>
-        <ul class="welcome-list">
-          <li>• 웨이즈·구글맵 : <strong>'조호 반석교회'</strong></li>
-          <li>• 레고랜드 5분 · Sunway 3분 · 푸트리하버 8분</li>
-          <li>• 담임목사 : 석용균 (<a class="tel-link" href="tel:+60167820566">+60 16 782 0566</a>)</li>
-          <li>• 부교역자 : 강찬용 전도사</li>
-          <li>• 주소 : no65-1, block A3, pusat perdagangan ion medini3, persiaran medini sentral 5. 79250</li>
+        <ul class="prayer-list">
+          <li><span class="dot" style="background:var(--blue)"></span><span>웨이즈·구글맵 : <strong>'조호 반석교회'</strong></span></li>
+          <li><span class="dot" style="background:var(--blue)"></span><span>레고랜드 5분 · Sunway 3분 · 푸트리하버 8분</span></li>
+          <li><span class="dot" style="background:var(--blue)"></span><span>담임목사 : 석용균 (<a class="tel-link" href="tel:+60167820566">+60 16 782 0566</a>)</span></li>
+          <li><span class="dot" style="background:var(--blue)"></span><span>부교역자 : 강찬용 전도사</span></li>
+          <li><span class="dot" style="background:var(--blue)"></span><span>주소 : no65-1, block A3, pusat perdagangan ion medini3, persiaran medini sentral 5. 79250</span></li>
         </ul>
       </div>
     </section>
